@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu Makanan - maem.</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      :root {
+        --brand-red: #d9534f;
+        --brand-orange: #f0ad4e;
+        --text-dark: #363636;
+        --bg-light: #fdfdfd;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: var(--bg-light) !important;
+        color: var(--text-dark);
+      }
+
+      .hero-carousel {
+        max-width: 800px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        border-radius: 0.5rem;
+        overflow: hidden;
+      }
+
+      .card-img-top {
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .navbar-brand {
+        color: var(--brand-red) !important;
+      }
+
+      .nav-link:hover {
+        color: var(--brand-red) !important;
+      }
+
+      .navbar .btn-outline-success {
+        border-color: var(--brand-orange);
+        color: var(--brand-orange);
+      }
+
+      .navbar .btn-outline-success:hover {
+        background-color: var(--brand-orange);
+        color: white;
+      }
+
+      h2 {
+        color: var(--brand-red);
+      }
+
+      .card {
+        transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+      }
+
+      .card .text-primary {
+        color: var(--brand-red) !important;
+      }
+
+      .card .btn-primary {
+        background-color: var(--brand-orange);
+        border-color: var(--brand-orange);
+        font-weight: bold;
+        transition: background-color 0.2s ease-in-out, transform 0.2s ease;
+      }
+
+      .card .btn-primary:hover {
+        background-color: #ec971f;
+        border-color: #ec971f;
+        transform: scale(1.05);
+      }
+
+      .list-group-item-action:hover,
+      .list-group-item-action:focus {
+        background-color: #fdf0d9;
+        color: var(--brand-red);
+        font-weight: bold;
+      }
+
+      footer.bg-dark {
+        background-color: var(--text-dark) !important;
+      }
+
+      footer h5,
+      footer h6 {
+        color: var(--brand-orange);
+      }
+
+      footer a:hover {
+        color: var(--brand-orange) !important;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="homepage.html">maem.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="productlist_makanan.html">Makanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="productlist_snack.html">Snack</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="productlist_minuman.html">Minuman</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Cari makanan favoritmu..." aria-label="Search" />
+            <button class="btn btn-outline-success" type="submit">Cari</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-4">
+      <header class="text-center mb-4">
+        <h1 class="display-5">Menu Makanan</h1>
+        <p class="lead text-muted">Pilih dan nikmati hidangan terbaik dari dapur kami.</p>
+      </header>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/nasi_goreng.jpg" class="card-img-top" alt="Nasi Goreng" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Nasi Goreng Spesial</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 20.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Nasi%20Goreng%20Spesial&slug=nasi_goreng&harga=20000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/mie_goreng.jpg" class="card-img-top" alt="Mie Goreng" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Mie Goreng</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 20.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Mie%20Goreng&slug=mie_goreng&harga=20000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/nasi_putih.jpg" class="card-img-top" alt="Nasi Putih" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Nasi Putih</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 5.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Nasi%20Putih&slug=nasi_putih&harga=5000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/kwetiau_goreng.jpg" class="card-img-top" alt="Kwetiau" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Kwetiau Goreng</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 22.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Kwetiau%20Goreng&slug=kwetiau_goreng&harga=22000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/koloke.jpg" class="card-img-top" alt="Koloke" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Koloke (Ayam Asam Manis)</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 32.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Koloke%20(Ayam%20Asam%20Manis)&slug=koloke&harga=32000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/fuyunghai.jpg" class="card-img-top" alt="Fuyunghai" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Fuyunghai</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 30.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Fuyunghai&slug=fuyunghai&harga=30000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/udang_goreng_tepung.jpg" class="card-img-top" alt="Udang Goreng Tepung" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Udang Goreng Tepung</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 38.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Udang%20Goreng%20Tepung&slug=udang_goreng_tepung&harga=38000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="image/cumi_goreng.jpg" class="card-img-top" alt="Cumi Goreng Tepung" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Cumi Goreng Tepung</h5>
+              <p class="card-text fs-5 fw-bold text-primary">Rp 35.000</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="detail_product.html?nama=Cumi%20Goreng%20Tepung&slug=cumi_goreng&harga=35000" class="btn btn-primary w-100">Beli</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-dark text-white mt-5">
+      <div class="container py-4">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>maem.</h5>
+            <p>Platform terbaik untuk menemukan makanan favorit di sekitar Anda.</p>
+          </div>
+          <div class="col-md-3">
+            <h6>Navigasi</h6>
+            <ul class="list-unstyled">
+              <li><a href="homepage.html" class="text-white text-decoration-none">Home</a></li>
+              <li><a href="productlist_makanan.html" class="text-white text-decoration-none">Makanan</a></li>
+              <li><a href="productlist_snack.html" class="text-white text-decoration-none">Snack</a></li>
+              <li><a href="productlist_minuman.html" class="text-white text-decoration-none">Minuman</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6>Ikuti Kami</h6>
+            <p>
+              <a href="#" class="text-white text-decoration-none">Instagram</a><br />
+              <a href="#" class="text-white text-decoration-none">Facebook</a>
+            </p>
+          </div>
+        </div>
+        <div class="text-center mt-3 border-top border-secondary pt-3">
+          <p>&copy; 2025 maem. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

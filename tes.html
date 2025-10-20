@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko Online Sederhana</title>
+    <style>
+      /* Reset & Font Dasar */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        line-height: 1.6;
+        color: #333;
+      }
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      /* Header */
+      .header {
+        background: #fff;
+        border-bottom: 1px solid #ddd;
+        padding: 1rem 0;
+      }
+      .header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+      .nav-menu a {
+        margin: 0 1rem;
+        text-decoration: none;
+        color: #333;
+      }
+      .nav-icons span {
+        margin-left: 1rem;
+        cursor: pointer;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: #f4f4f4;
+        color: #333;
+        text-align: center;
+        padding: 4rem 0;
+      }
+      .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+      .cta-button {
+        display: inline-block;
+        background: #007bff;
+        color: #fff;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 1rem;
+      }
+
+      /* Product Showcase */
+      .product-showcase {
+        padding: 2rem 0;
+        text-align: center;
+      }
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+      .product-card {
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        padding: 1rem;
+        text-align: left;
+      }
+      .product-card img {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 1rem;
+      }
+      .product-card h3 {
+        font-size: 1.1rem;
+      }
+      .product-card .price {
+        font-weight: bold;
+        color: #007bff;
+      }
+      .product-card button {
+        width: 100%;
+        padding: 0.75rem;
+        background: #28a745;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 1rem;
+      }
+
+      /* Footer */
+      .footer {
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 1.5rem 0;
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">TokoKu</div>
+        <nav class="nav-menu">
+          <a href="#">Pria</a>
+          <a href="#">Wanita</a>
+          <a href="#">Anak</a>
+          <a href="#">Sale</a>
+        </nav>
+        <div class="nav-icons"><span>Search</span> | <span>Login</span> | <span>Cart</span></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Koleksi Terbaru Musim Ini</h1>
+          <p>Dapatkan diskon hingga 50% untuk produk pilihan.</p>
+          <a href="#" class="cta-button">Belanja Sekarang</a>
+        </div>
+      </section>
+
+      <section class="product-showcase">
+        <div class="container">
+          <h2>Produk Terlaris</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <img src="https://via.placeholder.com/300" alt="Gambar Produk" />
+              <h3>Nama Produk Keren</h3>
+              <p class="price">Rp 150.000</p>
+              <button>Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+              <img src="https://via.placeholder.com/300" alt="Gambar Produk" />
+              <h3>Produk Lainnya</h3>
+              <p class="price">Rp 200.000</p>
+              <button>Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+              <img src="https://via.placeholder.com/300" alt="Gambar Produk" />
+              <h3>Item Fashionable</h3>
+              <p class="price">Rp 175.000</p>
+              <button>Tambah ke Keranjang</button>
+            </div>
+            <div class="product-card">
+              <img src="https://via.placeholder.com/300" alt="Gambar Produk" />
+              <h3>Barang Unik</h3>
+              <p class="price">Rp 250.000</p>
+              <button>Tambah ke Keranjang</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 TokoKu. Semua Hak Dilindungi.</p>
+      </div>
+    </footer>
+  </body>
+</html>
